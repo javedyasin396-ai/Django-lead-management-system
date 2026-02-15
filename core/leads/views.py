@@ -59,3 +59,4 @@ def export_leads_csv(request):
         writer.writerow([lead.name, lead.email, lead.phone, lead.status])
 
     return response
+print("FORM SUBMITTED SUCCESSFULLY")
